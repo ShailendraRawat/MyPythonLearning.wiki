@@ -1,8 +1,0 @@
-### important links:###
-((*Quick Python Starter:*))
-
-http://www.diveintopython3.net/table-of-contents.html#files
-
-((*Python eclipse setup:*))
-
-https://www.ics.uci.edu/~pattis/common/handouts/introtopythonineclipse/
